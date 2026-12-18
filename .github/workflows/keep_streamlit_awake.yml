@@ -1,10 +1,9 @@
 name: Keep Streamlit App Awake
 
 on:
-  schedule:
-    # Streamlit Community Cloud は無通信が12時間続くと休止するため，
-    # 余裕を持って8時間ごとにデプロイ元ブランチへ更新通知を送る。
-    - cron: "17 */8 * * *"
+  # 定期実行は停止（2026-12-19）。Streamlit Cloud の公開版は使っておらず，
+  # Mac で常駐するローカル版（com.kt.outage-dashboard）だけを使うため。
+  # 公開版を再開するときは schedule（cron: "17 */8 * * *"）を戻す。
   workflow_dispatch:
 
 permissions:
